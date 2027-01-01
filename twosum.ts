@@ -13,5 +13,13 @@ function twonumber(nums:number[],target:number){
         }
         return []
 }
+
 console.log(twonumber(disarray,165))
+
+let num:number=100;
+let lastdigit:number=num%10;
+
+num=Math.floor(num/10)
+console.log(lastdigit)
+console.log(num)
 export{}
