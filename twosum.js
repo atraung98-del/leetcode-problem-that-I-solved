@@ -1,6 +1,6 @@
 // target is 9;
 // when you want to get any target like 26//
-// current code is multiple//
+// current code is multiply//
 const disarray = [2, 7, 11, 15];
 function twonumber(nums, target) {
     for (let i = 2; i < nums.length; i++) {
@@ -13,8 +13,24 @@ function twonumber(nums, target) {
     return [];
 }
 console.log(twonumber(disarray, 165));
-let num = 100;
+// get last number and remove
+let num = 1234;
 let lastdigit = num % 10;
 num = Math.floor(num / 10);
 console.log(lastdigit);
 console.log(num);
+// array number finding two time
+var containsDuplicate = function (nums) {
+    for (let i = 0; i < nums.length; i++) {
+        for (let j = 0; j < i + 1; j++) {
+            if (nums[i] === nums[j]) {
+                return true;
+            }
+        }
+    }
+    return false;
+};
+console.log(containsDuplicate([1, 2, 3, 1]));
+console.log(containsDuplicate([1, 2, 3, 4]));
+console.log(containsDuplicate([1, 1, 1, 3, 3, 4, 3, 2, 4, 2]));
+containsDuplicate;
